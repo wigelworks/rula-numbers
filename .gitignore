@@ -1,0 +1,21 @@
+# secrets
+.env
+.env.*
+*.pem
+*.key
+
+# dependencies and build output
+node_modules/
+dist/
+.cache/
+
+# editor and system
+.DS_Store
+*.log
+
+# orchestrator state (only its config.toml is committed)
+.orchestrator/*
+!.orchestrator/config.toml
+
+# family recordings (the parents' voice) never go into git
+public/voice/

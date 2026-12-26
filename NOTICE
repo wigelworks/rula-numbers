@@ -1,0 +1,14 @@
+Rula and the numbers (רוּלָה וְהַמִּסְפָּרִים)
+Copyright 2026 WigelWorks
+
+The source code of Rula and the numbers is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The licence does NOT cover the WigelWorks brand and artwork, which are all rights reserved:
+  - the name "WigelWorks", its wordmark and logos;
+  - the files in src/brand/ (interface styles, colour tokens, wordmark);
+  - Rula the cat (src/Cat.tsx) and the other drawings (src/art.tsx: cubes, towers, yarn balls, basket);
+  - the Home Screen icons in public/icons/ and their source scripts/icon.svg.
+They are included so the game builds and looks as intended. If you publish a changed version, replace them with
+your own name, logo, characters and icons, and do not present it as a WigelWorks product.
+
+Third-party software and fonts keep their own licences: see CREDITS.md.
